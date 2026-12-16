@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейс: запись к бровисту</title>
+<meta name="claude:search" content="Кейс по запуску сайта и онлайн-записи для мастера-бровиста, который принимает на дому. Страница показывает, откуда пришли записи, цифры по месяцам и что было сделано. Похожа на разбор кейса в портфолио веб-студии с графиками и выводами.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0a12);--ink:light-dark(#1a1220,#f3eef6);--mute:light-dark(#5d5266,#b8aec0);--band:#3d1230;--bandink:#fbeef5;--rose:light-dark(#fbe9f1,#241420);--acc:#e0115f;--line:light-dark(#eadde4,#2e2433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:18px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:var(--bandink)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kick{font-size:15px;opacity:.8;margin-bottom:14px}
+.lead{font-size:18px;margin-top:18px;opacity:.92}
+.big{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:26px}
+.big div{font-size:14px;opacity:.85;max-width:15em}
+.big b{display:block;font:800 clamp(34px,4.4vw,48px)/1 "Red Hat Display",sans-serif;opacity:1;color:#fff;margin-bottom:4px}
+.big .hot b{color:#ff6fa5}
+.funnel{background:rgba(255,255,255,.06);border-radius:18px;padding:clamp(18px,2.4vw,28px)}
+.funnel h3{font-size:17px;margin-bottom:16px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;margin-bottom:12px;font-size:15px}
+.bar{height:26px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i{display:block;height:100%;background:#ff6fa5;border-radius:6px}
+.row .n{font:700 18px "Red Hat Display",sans-serif;text-align:right}
+.note{font-size:13px;opacity:.75;margin-top:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+.step{border-top:3px solid var(--acc);padding-top:14px}
+.step span{font-size:14px;color:var(--mute)}
+.step p{font-size:16px;margin-top:6px}
+.rose{background:var(--rose)}
+.months{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end;height:220px;margin-top:8px}
+.m{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:6px}
+.m i{width:100%;max-width:64px;background:var(--acc);border-radius:6px 6px 0 0;display:block}
+.m.off i{background:var(--line)}
+.m b{font:700 17px "Red Hat Display",sans-serif}
+.ml{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;font-size:13px;color:var(--mute);text-align:center;margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.facts{display:grid;gap:14px;margin-top:6px}
+.facts div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:baseline}
+.facts b{font:800 26px/1 "Red Hat Display",sans-serif;color:var(--acc)}
+.cta{background:var(--band);color:var(--bandink)}
+.cta .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.btn{display:inline-block;background:#ff6fa5;color:#2a0a1d;font-weight:700;padding:14px 22px;border-radius:12px;text-decoration:none;min-height:44px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{font-size:14px;color:var(--mute)}
+.cta .small{color:var(--bandink);opacity:.75}
+@media(max-width:820px){.hero .in,.two,.cta .in{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr) 3em}.row .bar{grid-column:1/-1;grid-row:2}.months,.ml{gap:4px}.m b{font-size:14px}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+<div class="in">
+<div>
+<div class="kick">Кейс · мастер-бровист, принимает на дому · Уфа · июнь-декабрь 2026</div>
+<h1>Запись к мастеру на дому: 111 нажатий «Записаться» за полгода без денег на рекламу</h1>
+<p class="lead">Сделал сайт с онлайн-записью и короткие ссылки для местных чатов. Больше половины записей с сайта пришло из бесплатных объявлений в чатах своего ЖК и района.</p>
+<div class="big">
+<div class="hot"><b>0 ₽</b>рекламного бюджета</div>
+<div><b>до 10</b>онлайн-записей за 30 дней через сайт</div>
+<div><b>13</b>отзывов на Яндекс Картах, рейтинг 4,7</div>
+</div>
+</div>
+<div class="funnel">
+<h3>Откуда пришли нажатия «Записаться», 14 июня - 16 декабря</h3>
+<div id="src"></div>
+<p class="note">64 из 111 нажатий пришли по меченым ссылкам. Остальные 47 нельзя точно привязать к источнику: прямые заходы, Карты, поиск.</p>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="in">
+<h2>Что было и что сделано</h2>
+<div class="grid3">
+<div class="step"><span>До старта</span><h3>Только сарафанное радио</h3><p>Мастер с 5-летним стажем, 10-15 записей в месяц от знакомых и постоянных клиенток. Ни сайта, ни карточки на картах, ни онлайн-записи.</p></div>
+<div class="step"><span>Середина июня</span><h3>Сайт, карточка, отзывы</h3><p>Одностраничник с прайсом, работами «до и после», тремя статьями и онлайн-записью. Карточка в Яндекс Картах. Скидка 10% за отзыв: за 6 недель 11 отзывов, сейчас их 13.</p></div>
+<div class="step"><span>Июль</span><h3>Ссылки и аналитика</h3><p>Короткие ссылки вида сайт/tg/название-чата: по ним видно, какой чат привёл запись. Telegram-бот присылал мастеру ежедневную сводку и проверял, работает ли сайт.</p></div>
+</div>
+<p class="small" style="margin-top:18px">Чистой работы над сайтом ушло несколько дней. Остальное время заняли сбор фото, текстов и прайса.</p>
+</div>
+</section>
+
+<section class="band rose">
+<div class="in">
+<h2>Нажатия «Записаться» по месяцам</h2>
+<div class="months" id="mon"></div>
+<div class="ml" id="monl"></div>
+<p class="small" style="margin-top:14px">В ноябре хостинг месяц не работал из-за аварии, и записи с сайта упали до нуля. Сайт вернулся, и только за первую половину декабря снова 14 нажатий. Данные: Яндекс Метрика, цель «Запись».</p>
+</div>
+</section>
+
+<section class="band">
+<div class="in two">
+<div>
+<h2>Результат</h2>
+<div class="facts">
+<div><b>до 10</b><span>онлайн-записей за 30 дней через сайт в пиковый август. До записи доходят 20-40% нажавших (по данным сервиса записи).</span></div>
+<div><b>+10-15</b><span>новых записей в месяц всего, со слов мастера. Часть людей смотрит сайт и пишет ей напрямую, поэтому эта цифра больше онлайн-записей.</span></div>
+<div><b>18-27 т ₽</b><span>дополнительной выручки в месяц при среднем чеке 1 800 ₽, если считать по словам мастера. 90% клиенток возвращаются.</span></div>
+</div>
+</div>
+<div>
+<h2>Что показали данные</h2>
+<p><b>Работают чаты района, а не Карты.</b> С Карт за 4,5 месяца пришло 291 посещение карточки, но всего 3 перехода на сайт. Карточка нужна как витрина отзывов, а записи приводят объявления в чатах ЖК, где живут клиентки.</p>
+<p><b>Сайт приносит записи сам.</b> Это видно по аварии: сайт пропал, и записи с него остановились.</p>
+<p><b>Мониторинга мало, нужен план переезда.</b> Бот предупредил о падении сразу, но без резервной копии и запасного хостинга сайт простоял месяц. Теперь это входит в каждый запуск.</p>
+</div>
+</div>
+</section>
+
+<section class="band cta">
+<div class="in">
+<div>
+<h2>Сделаю такую же систему записи для вас</h2>
+<p>Подойдёт мастерам и небольшим студиям, к которым приходят из своего района: брови, ногти, массаж, репетиторы, ремонт техники. Сайт с ценами и онлайн-записью, ссылки, по которым видно, какой чат привёл клиента, и проверка, что сайт работает.</p>
+<p class="small">Посмотреть сайт из кейса: <a href="https://browboss-ufa.ru/">browboss-ufa.ru</a></p>
+</div>
+<div>
+<p style="font-size:18px;margin-bottom:6px"><b>Эмиль</b></p>
+<p class="small">6 лет вёл digital-проекты в агентствах: сайты, приложения, продвижение.</p>
+<p style="margin-top:18px"><a class="btn" href="https://t.me/weidust102">Написать в Telegram</a></p>
+<p class="small">Telegram: @weidust102</p>
+</div>
+</div>
+</section>
+
+<script>
+{
+const src=[["Чаты ЖК «Сосны»",43,106],["Чаты «Уфа и пригород»",9,38],["Барахолка «Сосны»",8,13],["Instagram",4,32],["Прочее",0,11]];
+const mx=43;
+document.getElementById('src').innerHTML=src.map(([n,v,vis])=>`<div class="row"><span>${n}<br><span style="font-size:13px;opacity:.7">${vis} визитов</span></span><div class="bar"><i style="width:${Math.max(v/mx*100,1)}%"></i></div><span class="n">${v}</span></div>`).join('');
+const mon=[["июнь*",16],["июль",20],["август",28],["сентябрь",20],["октябрь",13],["ноябрь",0,1],["декабрь*",14]];
+const top=28;
+document.getElementById('mon').innerHTML=mon.map(([l,v,off])=>`<div class="m${off?' off':''}"><b>${v}</b><i style="height:${off?3:v/top*170}px"></i></div>`).join('');
+document.getElementById('monl').innerHTML=mon.map(([l])=>`<span>${l}</span>`).join('');
+}
+</script>
+<p class="band small" style="padding-top:0;max-width:1240px;margin:0 auto">* июнь с 14-го, декабрь по 16-е. Источники: Яндекс Метрика, Яндекс Бизнес, Вебмастер, статистика сервиса онлайн-записи.</p>
+</body>
+</html>
