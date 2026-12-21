@@ -3,129 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Кейс: запись к бровисту</title>
-<meta name="claude:search" content="Кейс по запуску сайта и онлайн-записи для мастера-бровиста, который принимает на дому. Страница показывает, откуда пришли записи, цифры по месяцам и что было сделано. Тёмный фон плавно переходит в серебро, источники нажатий нарисованы как медные провода с бегущими электронами, месяц без сайта показан обрывом провода.">
-<meta name="description" content="Как мастер бровей получает записи из чатов своего ЖК без рекламного бюджета: сайт с онлайн-записью, бот для ссылок и разбор данных.">
-<meta property="og:title" content="Как мастер бровей получает записи из чатов своего ЖК без рекламного бюджета">
-<meta property="og:description" content="Кейс: сайт с онлайн-записью и ссылки для местных чатов.">
+<title>Эмиль: сайты, реклама и Telegram-боты для бизнеса под ключ</title>
+<meta name="description" content="Решаю задачи бизнеса под ключ: сайт, реклама, аналитика и Telegram-боты. 6 лет веду проекты от старта до сдачи, работаю напрямую с владельцами.">
+<meta property="og:title" content="Эмиль: сайты, реклама и Telegram-боты для бизнеса под ключ">
+<meta property="og:description" content="6 лет веду digital-проекты от старта до сдачи. Работаю напрямую с владельцами, без посредников.">
+<meta property="og:image" content="https://weidust102.github.io/img/emil.jpg">
 <meta name="theme-color" content="#08090b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/emil.webp" type="image/webp">
 <style>
-:root{color-scheme:dark;--bg:#08090b;--ink:#eceef1;--mute:#b1b6bf;--cu:#e39a6c;--cud:#a04a18;--dark:#14161a}
+:root{color-scheme:dark;--bg:#08090b;--ink:#eceef1;--mute:#b1b6bf;--cu:#e39a6c;--cud:#a04a18;--dark:#14161a;--pad:max(5vw,16px)}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-weight:500;line-height:1.08;text-wrap:balance}
-h1{padding-top:8px;font-size:clamp(32px,3.9vw,52px);letter-spacing:-.02em;max-width:17em}
+h1{font-size:clamp(32px,3.9vw,54px);letter-spacing:-.02em}
 h2{font-size:clamp(28px,3.2vw,42px);letter-spacing:-.015em;margin-bottom:clamp(28px,3.4vw,44px)}
 h3{font-size:21px;line-height:1.2}
 p{text-wrap:pretty}
 a{color:inherit;text-underline-offset:4px}
 :focus-visible{outline:2px solid var(--cu);outline-offset:4px}
-b.n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;letter-spacing:-.05em}
+.n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;letter-spacing:-.04em}
 main{position:relative;isolation:isolate;overflow:clip}
-section,nav,footer{position:relative;padding-inline:max(5vw,16px)}
+section,nav,footer{position:relative;padding-inline:var(--pad)}
 section{padding-block:clamp(48px,6.5vw,104px)}
 .in{max-width:1240px;margin-inline:auto}
-/* свет: большие эллипсы, которые гаснут раньше края и заходят в соседние секции */
 section::before{content:"";position:absolute;z-index:-1;inset:-22% 0;pointer-events:none;background:var(--light,none)}
-.hero{padding-block:0 clamp(40px,5vw,72px);--light:radial-gradient(ellipse 82% 48% at var(--px,106%) 51% in oklab,#d3d8df 0,#b3b9c3 14%,#878d98 28%,#5a5f69 43%,#363a41 58%,#1d2025 73%,#101216 87%,#08090b00 100%)}
-.steps{--light:radial-gradient(ellipse 62% 48% at -8% 50% in oklab,#555a63 0,#3d4148 24%,#25282d 50%,#141619 76%,#08090b00 100%)}
-.res{--light:radial-gradient(ellipse 70% 48% at 108% 50% in oklab,#6e747e 0,#4b4f57 24%,#2b2e34 50%,#15171b 76%,#08090b00 100%)}
-.cta{--light:radial-gradient(ellipse 78% 62% at var(--px,100%) 76% in oklab,#dfe3e8 0,#b9bfc8 16%,#878d98 32%,#555a63 48%,#2f3238 64%,#16181c 82%,#08090b00 100%)}
+.hero{padding-block:0 clamp(48px,6vw,96px);--light:radial-gradient(ellipse 70% 52% at var(--px,96%) 48% in oklab,#d3d8df 0,#b3b9c3 14%,#878d98 28%,#5a5f69 43%,#363a41 58%,#1d2025 73%,#101216 87%,#08090b00 100%)}
+.svc{--light:radial-gradient(ellipse 62% 44% at -8% 46% in oklab,#555a63 0,#3d4148 24%,#25282d 50%,#141619 76%,#08090b00 100%)}
+.how{--light:radial-gradient(ellipse 66% 46% at 108% 50% in oklab,#6e747e 0,#4b4f57 24%,#2b2e34 50%,#15171b 76%,#08090b00 100%)}
+.cta{--light:radial-gradient(ellipse 74% 46% at var(--px,100%) 52% in oklab,#dfe3e8 0,#b9bfc8 16%,#878d98 32%,#555a63 48%,#2f3238 64%,#16181c 82%,#08090b00 100%)}
 
 nav{display:flex;justify-content:space-between;gap:16px;padding-block:20px;font-size:16px;z-index:1}
 nav b{font-weight:600}
 nav a{color:var(--mute);text-decoration:none}nav a:hover{color:#fff}
-.lead{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;margin:22px 0 32px}
-.lead p{color:var(--mute);max-width:31em}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:500;text-decoration:none;color:#1c0d04;background:linear-gradient(180deg in oklab,#f6c3a0,#d98a5a);transition:box-shadow .5s,transform .5s}
 .btn:hover{transform:translateY(-1px);box-shadow:0 0 0 5px #e39a6c40}
+.lnk{color:var(--cu);text-decoration:none;border-bottom:1px solid #e39a6c55;transition:border-color .4s}.lnk:hover{border-color:var(--cu)}
 
-.plate{position:relative;border-radius:18px;padding:clamp(14px,2.2vw,30px)}
-.wires{display:grid;grid-template-columns:minmax(0,15.5em) minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr);height:clamp(330px,44svh,430px);background:linear-gradient(102deg in oklab,#101216 0,#191b20 22%,#30343b 40%,#656b75 58%,#a2a9b3 74%,#cfd4da 88%,#e6e9ed 100%);box-shadow:inset 0 1px 0 #ffffff30,inset 0 0 0 1px #ffffff12,0 40px 90px -40px #000}
-.wires ul{list-style:none;margin:0;padding:0;display:grid;grid-template-rows:repeat(5,minmax(0,1fr))}
-.wires li{display:grid;grid-template-columns:minmax(0,1fr) 1.6em;gap:10px;align-items:center;font-size:16px;line-height:1.25;padding-right:12px}
-.wires li b{font-size:20px;text-align:right}
-.wires>*{min-height:0}.wires canvas{display:block;width:100%;height:100%}
-.out{align-self:center;color:var(--dark);padding-left:18px;font-size:16px;line-height:1.35;max-width:12.5em}
-.out b{display:block;font-size:clamp(46px,6.6vw,96px);line-height:1;margin-bottom:8px}
-.out span{white-space:nowrap}
-.note,.stats{position:relative}
-.note{font-size:15px;color:var(--mute);margin-top:18px;max-width:46em}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(36px,4.5vw,60px)}
-.stats b,.facts b{display:block;color:var(--ink);word-spacing:-.3em;font-size:clamp(34px,4.4vw,60px);line-height:1;margin-bottom:10px;white-space:nowrap}
-.stats div{color:#c3c8d0}
+/* первый экран: текст слева, портрет в медной рамке справа */
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:center;padding-top:clamp(16px,3vw,48px)}
+.eye{color:var(--cu);font-size:16px;margin-bottom:18px}
+.top .lead{color:var(--mute);max-width:31em;margin:24px 0 32px}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.act span{color:var(--mute);font-size:15px}
+.ph{position:relative;justify-self:end;width:min(100%,420px);aspect-ratio:720/964;margin:0;border-radius:18px;background:#121317;box-shadow:0 50px 100px -40px #000,inset 0 0 0 1px #ffffff12}
+.ph picture,.ph img{display:block;width:100%;height:100%;border-radius:18px}
+.ph img{object-fit:cover;filter:saturate(.72) contrast(1.04);-webkit-mask:linear-gradient(180deg,#000 62%,#0000 99%);mask:linear-gradient(180deg,#000 62%,#0000 99%)}
+.ph svg{position:absolute;inset:-9px;width:calc(100% + 18px);height:calc(100% + 18px);overflow:visible;pointer-events:none}
+.ph .tr{fill:none;stroke-width:1.5}
+.ph .pl{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:.07 .93;animation:ring 9s linear infinite}
+.ph .pl+.pl{animation-delay:-4.5s}
+@keyframes ring{to{stroke-dashoffset:-1}}
+.ph figcaption{position:absolute;left:22px;right:22px;bottom:20px;font-size:15px;line-height:1.4;color:#c3c8d0}
+.ph figcaption b{display:block;color:var(--ink);font-weight:500;font-size:18px}
 
-.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.row>div{padding-right:clamp(20px,3vw,48px)}
-.row p{color:var(--mute)}
-.row span{display:block;color:var(--cu);margin-bottom:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(44px,5vw,72px);position:relative}
+.facts b{display:block;font-size:clamp(34px,4.2vw,56px);line-height:1;margin-bottom:10px;white-space:nowrap;word-spacing:-.3em}
+.facts div{color:#c3c8d0}
+
+/* услуги: каждая строка на своём медном проводе */
+.list{border-top:1px solid #ffffff14}
+.it{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) minmax(0,13em);gap:12px clamp(24px,4vw,64px);padding:30px 0 34px;border-bottom:1px solid #ffffff14;position:relative}
+.it h3 small{display:block;font-size:15px;color:var(--mute);font-weight:400;margin-top:8px;line-height:1.4}
+.it p{color:#c3c8d0;max-width:36em}
+.it p+p{margin-top:12px}
+.pr{text-align:right}
+.it h3{grid-area:1/1}.it>div:nth-child(4){grid-area:1/2}.pr{grid-area:1/3}
+.pr b{display:block;font-size:22px;line-height:1.2;white-space:nowrap}
+.pr span{display:block;color:var(--mute);font-size:15px;margin-top:6px}
+.it .w{position:absolute;left:0;right:0;top:-1px;height:3px;overflow:clip}
+.it .w i{position:absolute;inset:0;animation:run 7s linear infinite}
+.it .w i::before{content:"";position:absolute;left:-90px;width:90px;height:3px;background:linear-gradient(90deg,#ffd9be00,#f0b083 70%,#fff1e6)}
+.it:nth-child(2) .w i{animation-delay:-1.4s}.it:nth-child(3) .w i{animation-delay:-4.2s}.it:nth-child(4) .w i{animation-delay:-2.8s}.it:nth-child(5) .w i{animation-delay:-5.6s}
+@keyframes run{from{transform:translateX(0)}to{transform:translateX(calc(100% + 90px))}}
+.inc{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;max-width:38em;font-size:16px;line-height:1.4}
+.inc li{position:relative;padding-left:20px}.inc li::before{content:"";position:absolute;left:0;top:.42em;width:8px;height:8px;box-sizing:border-box;border-radius:50%;border:2px solid var(--cu)}
+.foot{margin-top:24px;font-size:17px;color:var(--ink);max-width:46em}
+
+/* кейс на серебряной пластине */
+.case{border-radius:18px;padding:clamp(24px,3.4vw,48px);color:var(--dark);background:linear-gradient(255deg in oklab,#8f96a1 0,#b6bcc6 22%,#d5d9df 48%,#e9ecef 72%,#d9dde3 100%);box-shadow:inset 0 1px 0 #fff,0 40px 90px -40px #000;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(32px,5vw,80px);align-items:end}
+.case .k{color:#7a3510;font-size:16px;margin-bottom:14px}
+.case h2{margin-bottom:18px;font-size:clamp(26px,2.7vw,36px)}
+.case p{color:#34383f}
+.case .lnk{color:#7a3510;border-color:#7a351066;font-weight:500;display:inline-block;margin-top:22px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nums b{display:block;font-size:clamp(34px,3.6vw,50px);line-height:1;margin-bottom:8px;color:var(--dark)}
+.nums div{font-size:15px;line-height:1.4;color:#34383f}
+
+/* как работаю */
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(20px,3vw,44px)}
+.row span{display:block;color:var(--cu);margin-bottom:10px;font-size:15px}
 .row h3{margin-bottom:12px}
-.w{position:relative;height:22px;margin:0 calc(-1*clamp(20px,3vw,48px)) 24px 0;overflow:clip}
-.w::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:linear-gradient(90deg,#f0b083,#c87442)}
-.w::after{content:"";position:absolute;left:0;box-sizing:border-box;top:2px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--cu)}
-.w.no::before{background:repeating-linear-gradient(90deg,#7b818b 0 6px,#0000 6px 14px)}.w.no::after{border-color:#7b818b}
-.w.tri::before{top:5px;height:12px;background:linear-gradient(180deg,#f0b083 0 2px,#0000 2px 5px,#e39a6c 5px 7px,#0000 7px 10px,#c87442 10px)}
-.w i{position:absolute;left:0;width:100%;top:8px;height:6px;animation:run 4.5s linear infinite}
-.w i::before{content:"";position:absolute;left:-26px;width:26px;height:6px;border-radius:6px;background:linear-gradient(90deg,#ffd9be00,#fff1e6)}
-.w i+i{animation-delay:-2.2s;top:3px}.w i+i+i{animation-delay:-3.3s;top:13px}
-@keyframes run{to{transform:translateX(calc(100% + 26px))}}
-
-.mon{background:linear-gradient(255deg in oklab,#8f96a1 0,#b6bcc6 22%,#d5d9df 48%,#e9ecef 72%,#d9dde3 100%);color:var(--dark);box-shadow:inset 0 1px 0 #fff;padding-block:clamp(22px,3vw,40px)}
-.mon svg{display:block;width:100%;height:clamp(250px,30vw,360px);overflow:visible}
-.mon text{font-family:"IBM Plex Sans",system-ui,sans-serif;fill:var(--dark);text-anchor:middle}
-.mon .v{font:500 24px "IBM Plex Mono",monospace}
-.mon .tr{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;transition:stroke-dashoffset 2.4s cubic-bezier(.4,0,.2,1)}
-.mon.wait .tr{stroke-dashoffset:1}
-.sp{animation:sp 3.4s infinite}
-@keyframes sp{0%,62%,70%,78%,100%{opacity:.25}65%,74%{opacity:1}}
-
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,64px)}
-.facts p,.finds p{color:#c3c8d0}
-.facts b{color:var(--ink)}
-.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,64px)}
-.finds h3{margin-bottom:12px}
-.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1040px}
-.sub{margin-top:clamp(56px,7vw,104px)}
+.row p{color:#c3c8d0}
 
 .cta{padding-bottom:clamp(56px,7vw,110px)}
-.cta .t{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px);max-width:1000px}
-.cta h2{margin-bottom:24px}
-.cta p{color:#c3c8d0}.cta p+p{margin-top:14px}
-.cir{display:flex;align-items:center;margin-top:clamp(36px,4.5vw,64px);margin-left:calc(-1*max(5vw,16px))}
-.cir .w{margin:0;flex:1}.cir .w::after{display:none}.cir .w.s{flex:0 1 110px}
+.cta .t{max-width:820px}
+.cta h2{margin-bottom:22px}
+.cta p{color:#c3c8d0}
+.cir{display:flex;align-items:center;margin-top:clamp(36px,4.5vw,64px);margin-left:calc(-1*var(--pad))}
+.cw{position:relative;height:22px;flex:1;overflow:clip}
+.cw.s{flex:0 1 110px}
+.cw::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:linear-gradient(90deg,#f0b083,#c87442)}
+.cw i{position:absolute;left:0;width:100%;top:8px;height:6px;animation:run2 4.5s linear infinite;opacity:1;transition:opacity .8s .9s}
+.cw i::before{content:"";position:absolute;left:-26px;width:26px;height:6px;border-radius:6px;background:linear-gradient(90deg,#ffd9be00,#fff1e6)}
+.cw i+i{animation-delay:-2.2s}
+@keyframes run2{to{transform:translateX(calc(100% + 26px))}}
 .cir svg{flex:none;width:84px;height:60px;margin:0 -2px;overflow:visible}
-.cir .arm{transform-origin:10px 30px;transform:rotate(0);transition:transform 1.1s cubic-bezier(.5,0,.2,1)}
+.cir .arm{transform-origin:10px 30px;transition:transform 1.1s cubic-bezier(.5,0,.2,1)}
 .cir.open .arm{transform:rotate(-30deg)}
-.cir .w i{opacity:1;transition:opacity .8s .9s}.cir.open .w i{opacity:0}
-footer{padding-block:22px;font-size:14px;color:#a9afb9}footer .in div{max-width:38em}
+.cir.open .cw i{opacity:0}
+.cta .ans{text-align:right;margin-top:18px;font-size:15px;color:var(--mute)}
+footer{padding-block:22px;font-size:14px;color:#a9afb9}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+@media(max-width:980px){
+ .it{grid-template-columns:minmax(0,1fr) minmax(0,12em)}.pr{grid-area:1/2}.it>div:nth-child(4){grid-area:2/1/3/3}
+}
 @media(max-width:820px){
- .row,.facts,.finds,.cta .t{grid-template-columns:minmax(0,1fr)}
- .row{gap:36px}.row>div{padding:0}.w{margin-right:calc(-1*max(5vw,16px))}
+ .top{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:28px}
+ .case{grid-template-columns:minmax(0,1fr)}
 }
-@media(max-width:700px){
- .wires{margin-inline:calc(6px - max(5vw,16px));padding:14px 14px 22px;height:auto;grid-template-columns:minmax(0,38%) minmax(0,1fr);grid-template-rows:380px 84px auto;background:linear-gradient(168deg in oklab,#101216 0,#16181c 34%,#24272d 52%,#4a4f58 66%,#8d939e 78%,#c3c9d1 89%,#e6e9ed 100%)}
- .wires li{font-size:15px;gap:8px;padding-right:10px}
- .wd{display:none}
- .wires canvas{grid-area:1/2/3/3}
- .out{grid-area:3/1/4/3;display:flex;align-items:center;justify-content:flex-end;gap:16px;max-width:none;padding:14px 0 0}
- .out b{font-size:clamp(68px,25vw,120px);margin:0;order:1}.out div{max-width:8.6em;text-align:right}
-}
-@media(max-width:600px){
- body{font-size:16px}section{--px:132%}
- .stats{grid-template-columns:minmax(0,1fr)}.stats div{display:grid;grid-template-columns:8.4em minmax(0,1fr);align-items:center}.stats b{margin:0;font-size:32px}
- .mon .v{font-size:19px}
+@media(max-width:640px){
+ body{font-size:16px}section{--px:120%}.inc{grid-template-columns:minmax(0,1fr)}
+ .top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:4px}
+ .ph{justify-self:stretch;width:auto;aspect-ratio:auto;height:min(92vw,380px);margin:40px calc(14px - var(--pad)) 0}
+ .ph img{object-position:50% 16%}
+ .top .lead{margin:22px 0 26px}
+ .act .btn{flex:1 1 100%;justify-content:center;min-height:56px}
+ .facts{grid-template-columns:minmax(0,1fr);gap:18px}.facts div{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:16px}.facts b{margin:0;font-size:clamp(26px,8vw,32px);min-width:4.6em}
+ .it{grid-template-columns:minmax(0,1fr);padding:26px 0 28px}.it h3,.pr,.it>div:nth-child(4){grid-area:auto}
+ .pr{text-align:left;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.pr span{margin:0}
+ .nums{grid-template-columns:minmax(0,1fr);gap:14px}.nums>div{display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:16px}.nums b{margin:0;font-size:32px;white-space:nowrap;min-width:2.6em}
+ .case{margin-inline:calc(6px - var(--pad));padding:26px 18px}
+ .row{grid-template-columns:minmax(0,1fr);gap:28px}
  .cir{position:relative;flex-wrap:wrap;margin-right:0}
- .cir .w.s{flex:1 1 0;margin-right:34px}
- .cir .btn{flex:0 0 calc(100% - max(5vw,16px));justify-content:center;margin:26px 0 0 max(5vw,16px);min-height:56px;z-index:1}
+ .cw.s{flex:1 1 0;margin-right:34px}
+ .cir .btn{flex:0 0 calc(100% - var(--pad));justify-content:center;margin:26px 0 0 var(--pad);min-height:56px;z-index:1}
  .cir::after{content:"";position:absolute;right:34px;top:29px;width:2px;height:60px;background:#c87442}
- .mon{margin-inline:calc(6px - max(5vw,16px));padding-inline:12px}.mon svg{height:290px}
 }
-@media(prefers-reduced-motion:reduce){.w i{animation:none;transform:translateX(50%)}.sp{animation:none;opacity:1}.btn,.arm,.mon .tr{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.it .w i,.cw i{animation:none;transform:translateX(50%)}.btn,.arm,.cw i{transition:none!important}}
 </style>
 </head>
 <body>
@@ -134,136 +154,109 @@ footer{padding-block:22px;font-size:14px;color:#a9afb9}footer .in div{max-width:
 <section class="hero">
 <nav style="padding-inline:0"><b>Эмиль</b><a href="https://t.me/weidust102">Telegram @weidust102</a></nav>
 <div class="in">
-<h1>Как мастер бровей получает записи из&nbsp;чатов своего ЖК без&nbsp;рекламного бюджета</h1>
-<div class="lead"><p>Мастер бровей, Уфа. Я сделал сайт с онлайн-записью и Telegram-бота, который выдаёт мастеру отдельную ссылку для каждого чата. Посты мастер публиковал сам, по моей инструкции. По ссылкам из чатов своего жилого комплекса «Записаться» нажали 51 раз.</p><a class="btn" href="https://t.me/weidust102">Обсудить проект в Telegram</a></div>
-<div class="plate wires" id="plate">
-<ul><li>Чаты своего ЖК<b class="n">43</b></li><li>Городской чат «Уфа и пригород»<b class="n">9</b></li><li>Барахолка своего ЖК<b class="n">8</b></li><li>Instagram<b class="n">4</b></li><li><span>Без метки<span class="wd">: прямые заходы, Карты, поиск</span></span><b class="n">47</b></li></ul>
-<canvas id="cv" aria-hidden="true"></canvas>
-<div class="out"><b class="n">111</b><div>нажатий «Записаться»</div></div>
+<div class="top">
+<div class="tx">
+<div class="a">
+<p class="eye">Digital-проекты для бизнеса</p>
+<h1>Решаю задачи бизнеса под&nbsp;ключ: сайт, реклама, аналитика и&nbsp;Telegram-боты</h1>
 </div>
-<p class="note">Один провод = одно нажатие «Записаться». Медные пришли по ссылкам из чатов и Instagram. У стальных источник неизвестен: прямые заходы, Карты, поиск. 14 июня – 16 декабря 2026.</p>
-<div class="stats"><div><b class="n">0 ₽</b>на рекламу: посты в чатах бесплатные</div><div><b class="n">20–30</b>записей в месяц вместо <span style="white-space:nowrap">10–15</span>, по словам мастера</div><div><b class="n">4,7</b>на Яндекс Картах, 13 отзывов</div></div>
+<div class="b">
+<p class="lead">Сайт ведёт клиента к заявке, реклама обращается к тем, кто ищет вашу услугу, а Telegram-бот даёт клиентам удобную связь с вами и держит вас в курсе обращений. 6&nbsp;лет веду проекты от старта до сдачи. Работаю напрямую с владельцами, без посредников.</p>
+<div class="act"><a class="btn" href="https://t.me/weidust102">Обсудить проект</a><span>Отвечу в тот же день</span></div>
+</div>
+</div>
+<figure class="ph">
+<picture><source srcset="img/emil.webp" type="image/webp"><img src="img/emil.jpg" width="720" height="964" alt="Эмиль"></picture>
+<svg id="ring" aria-hidden="true"></svg>
+<figcaption><b>Эмиль</b>Руководитель digital-проектов</figcaption>
+</figure>
+</div>
+<div class="facts">
+<div><b class="n">6 лет</b>веду digital-проекты: сайты, приложения, продвижение</div>
+<div><b class="n">под ключ</b>сайт, бот, аналитика и начальное SEO в одном проекте</div>
+<div><b class="n">от 1 дня</b>аудит сайта и аналитики, когда есть доступы</div>
+</div>
 </div>
 </section>
 
-<section class="steps"><div class="in">
-<h2>Что было и что сделано</h2>
-<div class="row">
-<div><div class="w no"></div><span>До старта</span><h3>Записи только от знакомых</h3><p>5 лет стажа, <span style="white-space:nowrap">10–15</span> записей в месяц. Клиенты договаривались о времени в личных сообщениях, найти мастера в интернете было нельзя.</p></div>
-<div><div class="w"><i></i></div><span>Середина июня</span><h3>Сайт и карточка на Картах</h3><p>Главная страница с ценами и фото «до и после», три статьи о бровях и кнопка «Записаться», которая открывает сервис онлайн-записи. Карточка на Яндекс Картах, сейчас на ней 13 отзывов.</p></div>
-<div><div class="w tri"><i></i><i></i><i></i></div><span>Июль</span><h3>Бот для ссылок и инструкция для постов</h3><p>Мастер пишет боту название чата и получает короткую ссылку на сайт. Как писать и где публиковать посты, я расписал в инструкции. По ссылкам видно, что чаты своего ЖК дали 51 нажатие, а городской чат 9. Ещё бот каждый день присылал сводку в рабочий чат и проверял, открывается ли сайт.</p></div>
+<section class="svc"><div class="in">
+<h2>Что вы получаете</h2>
+<div class="list">
+<div class="it"><div class="w"><i></i></div>
+<h3>Сайт под ключ<small>от идеи до запуска и поддержки</small></h3>
+<div class="pr"><b class="n">от 45&nbsp;000&nbsp;₽</b><span>весь состав уже в этой цене</span></div>
+<div><p>Сайт, бот и аналитика спроектированы вместе под вашу задачу: клиент легко оставляет заявку, а вы видите, какие каналы приводят обращения.</p>
+<ul class="inc"><li>Проект: структура, содержание, путь клиента к заявке</li><li>Сайт с заявкой или онлайн-записью</li><li>Telegram-бот для связи и уведомлений</li><li>Метрика: обращения и их источники</li><li>Начальное SEO для Яндекса и Google</li><li>Поддержка 30&nbsp;дней после запуска</li></ul></div>
 </div>
-<p class="note" style="margin-top:36px">Разработка заняла несколько дней. Дольше собирали фото, тексты и прайс.</p>
+<div class="it"><div class="w"><i></i></div>
+<h3>Telegram-боты<small>для клиентов и для владельца</small></h3>
+<div class="pr"><b class="n">под задачу</b><span>рассчитаю после обсуждения</span></div>
+<div><p>Клиенту удобно обратиться к вам в привычном мессенджере. Вам приходит главное: сводка за день, источники обращений, сигнал, если сайт недоступен. Сценарий проектирую под то, как устроена работа у вас.</p><p><a class="lnk" href="brovist/">Бот для владельца в реальном проекте →</a></p></div>
+</div>
+<div class="it"><div class="w"><i></i></div>
+<h3>Аудит сайта и аналитики<small>когда сайт есть, а обращений мало</small></h3>
+<div class="pr"><b class="n">от 15&nbsp;000&nbsp;₽</b><span>от 1 дня, когда есть доступы</span></div>
+<div><p>Вы узнаёте, на каком шаге сайт теряет клиентов и почему. Разбираю сам сайт, его видимость в поиске и учёт обращений. На руках остаётся план: что исправить в первую очередь и зачем.</p></div>
+</div>
+<div class="it"><div class="w"><i></i></div>
+<h3>SEO-продвижение<small>Яндекс и Google</small></h3>
+<div class="pr"><b class="n">от 40&nbsp;000&nbsp;₽</b><span>в месяц</span></div>
+<div><p>Продвигаю сайт по запросам людей, которые уже ищут вашу услугу. Устраняю технические ошибки, выстраиваю структуру сайта и развиваю страницы под спрос в вашем регионе. Динамику вы видите по позициям, переходам и обращениям.</p></div>
+</div>
+<div class="it"><div class="w"><i></i></div>
+<h3>Яндекс Директ<small>запуск и ведение рекламы</small></h3>
+<div class="pr"><b class="n">от 30&nbsp;000&nbsp;₽</b><span>в месяц, рекламный бюджет отдельно</span></div>
+<div><p>Реклама настроена на тех, кто ищет вашу услугу. Отсекаю случайные запросы, проверяю разные объявления и управляю рекламой по стоимости обращения. Вы видите, во сколько обходится каждое.</p></div>
+</div>
+</div>
+<p class="foot">SEO и Яндекс Директ вместе от 60&nbsp;000&nbsp;₽ в месяц: общая аналитика и один отчёт по двум каналам.</p>
 </div></section>
 
 <section><div class="in">
-<h2>В ноябре сайт месяц не открывался</h2>
-<div class="plate mon" id="mon"><svg id="ch" role="img" aria-label="Нажатия «Записаться» по месяцам: июнь 16, июль 20, август 28, сентябрь 20, октябрь 13, ноябрь 0, декабрь 14"></svg></div>
-<p class="note">Нажатия «Записаться» по месяцам, июнь с 14-го, декабрь по 16-е. В ноябре у хостинга была авария, и нажатий не было. В декабре сайт снова работает: 14 нажатий за 16 дней, почти как в августе, лучшем месяце.</p>
+<div class="case">
+<div><p class="k">Кейс</p><h2>Как привлекать клиентов без вложений в рекламу</h2>
+<p>Владелец бизнеса получил сайт и Telegram-бота и увидел, какие площадки приводят людей к кнопке «Записаться». Внутри: что сработало, что нет и какие получились цифры.</p>
+<a class="lnk" href="brovist/">Смотреть, как это устроено →</a></div>
+<div class="nums">
+<div><b class="n">0 ₽</b>вложено в рекламу</div>
+<div><b class="n">111</b>нажатий «Записаться» за полгода</div>
+<div><b class="n">≈ ×2</b>выручка в месяц, по словам владельца, с учётом повышения цен</div>
+</div>
+</div>
 </div></section>
 
-<section class="res"><div class="in">
-<h2>Что это дало мастеру</h2>
-<div class="facts two">
-<div><b class="n">почти ×2</b><p>выручка в месяц, по словам мастера. Часть роста дало повышение цен при запуске сайта.</p></div>
-<div><b class="n">3–10</b><p>онлайн-записей за 30 дней через сайт с июля по сентябрь, больше всего к 20 августа. Из 10 нажавших «Записаться» запись оформляют от 2 до 4, по данным сервиса записи.</p></div>
-</div>
-<h2 class="sub">Что показали данные</h2>
-<div class="finds two">
-<div><h3>Больше половины нажатий «Записаться» пришли из чатов ЖК. С Карт на сайт перешли 3 раза</h3><p>С августа по середину декабря карточку на Картах открыли 291 раз. Из карточки 6 раз позвонили и 3 раза перешли на сайт. По ссылкам из чатов своего ЖК «Записаться» нажали 51 раз за полгода.</p></div>
-<div><h3>Авария хостинга</h3><p>3 ноября бот сообщил, что сайт не отвечает. Запасного хостинга не было, и сайт не работал месяц. Теперь до запуска делаю резервную копию и готовлю переезд на другой хостинг.</p></div>
+<section class="how"><div class="in">
+<h2>Как проходит работа</h2>
+<div class="row">
+<div><span class="n">01</span><h3>Погружаюсь в задачу</h3><p>Выясняю ваше видение, идею и цель, смотрю на проект глазами владельца. Опираясь на опыт, предлагаю решение, которое подойдёт вашему бизнесу.</p></div>
+<div><span class="n">02</span><h3>Формирую план работ</h3><p>До старта у вас на руках состав работ, сроки и стоимость. Вы понимаете, что будет сделано и какой результат вы за это получите.</p></div>
+<div><span class="n">03</span><h3>Довожу до результата</h3><p>Итог вы видите сами, в цифрах. По этим данным формирую план развития сайта. Недоделанных задач после меня не остаётся.</p></div>
 </div>
 </div></section>
 
 <section class="cta"><div class="in">
-<div class="t"><div><h2>Настрою онлайн-запись и подсчёт клиентов по чатам для вашего дела</h2>
-<p>Подойдёт мастерам бровей и ногтей, массажистам, репетиторам, к которым ходят из соседних домов. Сайт с ценами и онлайн-записью, отдельные ссылки для чатов, чтобы видеть, откуда приходят клиенты, и уведомление, если сайт перестал открываться.</p><p>Сайт собираю за несколько дней, когда готовы фото и прайс.</p></div>
-<div style="align-self:end"><h3>Эмиль</h3><p style="margin-top:10px">6 лет вёл digital-проекты в агентствах: сайты, приложения, продвижение. В этом проекте я сделал сайт и Telegram-бота для ссылок и разобрал данные Метрики, Яндекс Бизнеса и Вебмастера. Отдельно делаю аудит сайта и аналитики, SEO и рекламу в Яндекс Директе.</p><p>Сайт из кейса: <a href="https://browboss-ufa.ru/">browboss-ufa.ru</a></p></div></div>
-<div class="cir" id="cir"><div class="w"><i></i><i style="top:8px"></i></div>
+<div class="t"><h2>Расскажите о своей задаче</h2>
+<p>Обсудим, к чему вы хотите прийти, и я предложу, с чего начать. Отвечу в тот же день.</p></div>
+<div class="cir open" id="cir"><div class="cw"><i></i><i></i></div>
 <svg viewBox="0 0 84 60" aria-hidden="true"><g fill="none" stroke="#e39a6c" stroke-linecap="round"><path d="M0 30H10M74 30H84" stroke-width="2"/><path class="arm" d="M10 30H74" stroke-width="5"/></g><g fill="#08090b" stroke="#e39a6c" stroke-width="3"><circle cx="10" cy="30" r="6"/><circle cx="74" cy="30" r="6"/></g></svg>
-<div class="w s"><i></i></div><a class="btn" href="https://t.me/weidust102">Обсудить проект в Telegram</a></div>
-<p class="note" style="text-align:right;margin-left:auto">Отвечу в тот же день.</p>
+<div class="cw s"><i></i></div><a class="btn" href="https://t.me/weidust102">Обсудить проект</a></div>
 </div></section>
-<footer><div class="in"><div>Источники: Яндекс Метрика (цель «Запись»), Яндекс Бизнес, Вебмастер, статистика сервиса онлайн-записи.</div></div></footer>
+<footer><div class="in"><span>Эмиль, 2026</span><a href="https://t.me/weidust102">Telegram @weidust102</a></div></footer>
 </main>
 
 <script>
 {
-const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-
-// 111 проводов: каждый провод = одно нажатие
-const F=[43,9,8,4,47],cv=$('cv'),x=cv.getContext('2d'),still=document.createElement('canvas'),sx=still.getContext('2d'),hot=document.createElement('canvas'),hx=hot.getContext('2d'),spot=document.createElement('canvas'),px=spot.getContext('2d'),R=130;
-let W=0,Hh=0,D=1,S=[],live=false,last=0,mx=0,my=0,tx=0,ty=0,heat=0,want=0,born=0;
-const mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k));
-const tall=matchMedia('(max-width:700px)'),touch=matchMedia('(hover:none)').matches;
-// широкий экран: плавная кривая; телефон: вправо, поворот, вниз в общий кабель
-const bez=(s,f)=>{
-  if(s.r){const l1=s.x-s.r,l2=s.r*Math.PI/2,l3=s.b-s.a-s.r;let d=f*(l1+l2+l3);if(d<l1)return[d,s.a];d-=l1;if(d<l2){const q=d/s.r;return[l1+Math.sin(q)*s.r,s.a+s.r-Math.cos(q)*s.r]}return[s.x,s.a+s.r+d-l2]}
-  const g=1-f,a=g*g*g,b=3*g*g*f,c=3*g*f*f,d=f*f*f;return[(b*.5+c*.42+d)*s.X,(a+b)*s.a+(c+d)*s.b]};
-const trace=(c,s)=>{c.beginPath();c.moveTo(0,s.a);if(s.r){c.arcTo(s.x,s.a,s.x,s.b,s.r);c.lineTo(s.x,s.b)}else c.bezierCurveTo(s.X*.5,s.a,s.X*.42,s.b,s.X,s.b)};
-const build=()=>{
-  D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;Hh=cv.clientHeight;if(!W||!Hh)return;
-  spot.width=spot.height=R*2*D;px.setTransform(D,0,0,D,0,0);for(const c of[cv,still,hot]){c.width=W*D;c.height=Hh*D}x.setTransform(D,0,0,D,0,0);sx.setTransform(D,0,0,D,0,0);hx.setTransform(D,0,0,D,0,0);hx.strokeStyle='#ffe2cc';hx.lineWidth=.9;
-  const T=tall.matches,rh=(T?$('plate').firstElementChild.clientHeight:Hh)/5,k=T?Math.min((rh-10)/47,(W-34)/111):Math.min(rh/50,1.9),ko=k*.92,X=W-7;S=[];let o=0;
-  F.forEach((v,g)=>{for(let i=0;i<v;i++){const u=v>1?i/(v-1):.5;S.push({g,X,r:T?14+(v-1-i)*k:0,x:W-3-o*k,a:rh*(g+.5)+(i-(v-1)/2)*k,b:T?Hh-8:Hh/2+(o-55)*ko,lit:Math.pow(Math.sin(Math.PI*(.12+.72*u)),2)});o++}});
-  S.forEach(s=>{const st=s.g===4,g=T?sx.createLinearGradient(0,s.a,0,Hh):sx.createLinearGradient(0,0,X,0),l=.35+.65*s.lit;
-    const A=st?mix([74,79,88],[190,197,207],l):mix([122,62,30],[255,196,156],l),B=st?mix([24,26,31],[92,98,108],l):mix([84,34,10],[205,112,62],l);
-    g.addColorStop(0,`rgb(${A})`);g.addColorStop(.45,`rgb(${mix(A,B,.35)})`);g.addColorStop(1,`rgb(${B})`);
-    sx.strokeStyle=g;sx.lineWidth=k*.78;trace(sx,s);sx.stroke();trace(hx,s);hx.stroke()});
-  const cw=111*k+6,g=T?sx.createLinearGradient(W,0,W-cw,0):sx.createLinearGradient(0,Hh/2-58*ko,0,Hh/2+58*ko);g.addColorStop(0,'#8a4118');g.addColorStop(.3,'#f2b68e');g.addColorStop(.6,'#b5602c');g.addColorStop(1,'#5e2708');
-  sx.fillStyle=g;sx.beginPath();T?sx.rect(W-cw,Hh-8,cw,8):sx.rect(W-8,Hh/2-58*ko,8,116*ko);sx.fill();
-  draw(performance.now());
-};
-// электроны: фаза копится по шагам, поэтому скорость меняется без рывков
-const E=Array.from({length:64},(_,i)=>({s:Math.floor((i+Math.random())*111/64),f:Math.random(),v:.085+.06*((i*.37)%1)}));
-const draw=t=>{
-  const dt=Math.min(.05,(t-last)/1000||0);last=t;if(!born)born=t;
-  heat+=(want-heat)*(1-Math.exp(-dt*2.2));mx+=(tx-mx)*(1-Math.exp(-dt*5));my+=(ty-my)*(1-Math.exp(-dt*5));
-  if(touch&&!calm&&S.length){const n=t/4200,f=n%1,q=bez(S[[20,47,56,62,88][Math.floor(n)%5]],f);mx=q[0];my=q[1];heat=Math.sin(Math.PI*f)*.9}
-  x.clearRect(0,0,W,Hh);const open=calm?1:1-Math.pow(1-Math.min(1,(t-born)/1800),3);
-  x.save();x.beginPath();tall.matches?x.rect(0,0,W,Hh*open):x.rect(0,0,W*open,Hh);x.clip();x.drawImage(still,0,0,W,Hh);
-  if(heat>.01){px.globalCompositeOperation='source-over';px.clearRect(0,0,R*2,R*2);px.drawImage(hot,R-mx,R-my,W,Hh);px.globalCompositeOperation='destination-in';const g=px.createRadialGradient(R,R,0,R,R,R);g.addColorStop(0,'rgba(0,0,0,.75)');g.addColorStop(.5,'rgba(0,0,0,.25)');g.addColorStop(1,'rgba(0,0,0,0)');px.fillStyle=g;px.fillRect(0,0,R*2,R*2);x.globalAlpha=heat;x.drawImage(spot,mx-R,my-R,R*2,R*2);x.globalAlpha=1}
-  x.lineCap='round';
-  E.forEach((e,i)=>{const s=S[e.s];if(!s||tall.matches&&i%3===2)return;e.f=(e.f+dt*e.v*(touch?1:1+heat*.9))%1;const fade=Math.min(1,e.f*9,(1-e.f)*14),st=s.g===4;
-    let p=bez(s,Math.max(0,e.f-.075));for(let i=1;i<=6;i++){const q=bez(s,Math.max(0,e.f-.075+.0125*i));x.strokeStyle=st?`rgba(240,244,250,${fade*i/8})`:`rgba(255,226,202,${fade*i/7})`;x.lineWidth=.8+i*.3;x.beginPath();x.moveTo(...p);x.lineTo(...q);x.stroke();p=q}
-    x.fillStyle=`rgba(255,214,184,${fade*.22})`;x.beginPath();x.arc(...p,6,0,7);x.fill();x.fillStyle=`rgba(255,250,245,${fade})`;x.beginPath();x.arc(...p,2,0,7);x.fill()});
-  x.restore();
-};
-const ro=new ResizeObserver(build);ro.observe(cv);tall.addEventListener('change',build);
-$('plate').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=e.clientX-r.left;ty=e.clientY-r.top;if(heat<.02){mx=tx;my=ty}want=calm?0:1});
-$('plate').addEventListener('pointerleave',()=>want=0);
-
-// провод по месяцам с обрывом в ноябре
-const M=[['июнь',16],['июль',20],['август',28],['сентябрь',20],['октябрь',13],['ноябрь',0],['декабрь',14]],ab=['июнь','июль','авг.','сент.','окт.','нояб.','дек.'];
-let dots=[],liveM=false;
-const chart=()=>{
-  const g=$('ch'),w=g.clientWidth,h=g.clientHeight;if(!w||!h)return;const c=w/7,base=h-46,y=v=>base-v/28*(base-44),small=w<640,r=small?6:Math.min(12,c*.16),gp=small?.16:.28;
-  let a=`M0 ${base}V${y(16)+r}Q0 ${y(16)} ${r} ${y(16)}`;
-  for(let i=1;i<5;i++){const X=c*i,y0=y(M[i-1][1]),y1=y(M[i][1]),s=Math.sign(y1-y0);a+=`H${X-r}Q${X} ${y0} ${X} ${y0+s*r}V${y1-s*r}Q${X} ${y1} ${X+r} ${y1}`}
-  const X=c*5,yo=y(13);a+=`H${X-r}Q${X} ${yo} ${X} ${yo+r}V${base-r}Q${X} ${base} ${X+r} ${base}H${X+c*gp}`;
-  const Z=c*6,yd=y(14),b=`M${X+c*(1-gp)} ${base}H${Z-r}Q${Z} ${base} ${Z} ${base-r}V${yd+r}Q${Z} ${yd} ${Z+r} ${yd}H${w}`;
-  g.setAttribute('viewBox',`0 0 ${w} ${h}`);
-  const wire=d=>`<path class="tr" pathLength="1" d="${d}" stroke="#7a3510" stroke-width="7"/><path class="tr" pathLength="1" d="${d}" stroke="#c8703c" stroke-width="4.5"/><path class="tr" pathLength="1" d="${d}" stroke="#f6c3a0" stroke-width="1.2" transform="translate(-.8 -1)"/>`;
-  const q=X+c*.5;
-  g.innerHTML='<defs><linearGradient id="fl" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a04a18" stop-opacity=".26"/><stop offset="1" stop-color="#a04a18" stop-opacity="0"/></linearGradient></defs>'
-   +M.map(([,v],i)=>v?`<rect x="${c*i}" y="${y(v)}" width="${c}" height="${base-y(v)}" fill="url(#fl)"/>`:'').join('')
-   +`<g id="el">${wire(a)}${wire(b)}</g>`
-   +`<g fill="#e9ecef" stroke="#7a3510" stroke-width="2.5"><circle cx="${X+c*gp}" cy="${base}" r="5"/><circle cx="${X+c*(1-gp)}" cy="${base}" r="5"/></g>`
-   +`<path class="sp" d="M${q-c*.1} ${base-2}l${c*.07} -7l${c*.03} 11l${c*.08} -9" fill="none" stroke="#a04a18" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`
-   +M.map(([n,v],i)=>`<text class="v" x="${c*(i+.5)}" y="${y(v)-(v?16:20)}">${v}</text><text x="${c*(i+.5)}" y="${h-10}" font-size="${small?13:16}">${small?ab[i]:n}</text>`).join('')
-   +`<g id="do">${'<circle r="3.2" fill="#fff6ef" stroke="#7a3510" stroke-width="1"/>'.repeat(9)}</g>`;
-  const P=g.querySelectorAll('#el path'),pa=P[0],pb=P[3],la=pa.getTotalLength(),lb=pb.getTotalLength();
-  dots=[...g.querySelectorAll('#do circle')].map((e,i)=>i<7?{e,p:pa,L:la,o:i/7}:{e,p:pb,L:lb,o:(i-7)/2});move(performance.now());
-};
-let seenM=calm?-1e9:0;
-const move=t=>dots.forEach(({e,p,L,o})=>{const f=((calm?0:t*.09/L)+o)%1,q=p.getPointAtLength(f*L);e.setAttribute('cx',q.x);e.setAttribute('cy',q.y);e.setAttribute('opacity',!seenM?0:Math.min(1,f*12,(1-f)*12)*(calm?1:Math.max(0,Math.min(1,(t-seenM-2200)/800))))});
-const rc=new ResizeObserver(chart);rc.observe($('ch'));
-if(!calm){$('mon').classList.add('wait');$('cir').classList.add('open')}
-const on=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;on.unobserve(e.target);e.target.classList.remove('wait','open');if(e.target.id==='mon'&&!seenM)seenM=performance.now()}),{threshold:.45});
-on.observe($('mon'));on.observe($('cir'));
-const vis=new IntersectionObserver(es=>es.forEach(e=>e.target===cv?live=e.isIntersecting:liveM=e.isIntersecting));
-vis.observe(cv);vis.observe($('ch'));
-if(!calm){const loop=t=>{if(live)draw(t);if(liveM)move(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// медная дорожка вокруг портрета, по ней бегут два импульса
+const ring=document.getElementById('ring');
+const draw=()=>{const w=ring.clientWidth,h=ring.clientHeight;if(!w||!h)return;const r=24,d=`M${r} 1H${w-r}Q${w-1} 1 ${w-1} ${r}V${h-r}Q${w-1} ${h-1} ${w-r} ${h-1}H${r}Q1 ${h-1} 1 ${h-r}V${r}Q1 1 ${r} 1Z`;
+ ring.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ ring.innerHTML=`<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0b083"/><stop offset=".55" stop-color="#a04a18" stop-opacity=".7"/><stop offset="1" stop-color="#a04a18" stop-opacity="0"/></linearGradient></defs><path class="tr" d="${d}" stroke="url(#rg)"/>`+(calm?'':`<path class="pl" pathLength="1" d="${d}" stroke="#fff1e6"/><path class="pl" pathLength="1" d="${d}" stroke="#ffd9be"/>`);};
+new ResizeObserver(draw).observe(ring);
+// рубильник замыкается, когда до него докрутили
+const cir=document.getElementById('cir');
+if(calm)cir.classList.remove('open');
+else new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){cir.classList.remove('open');o.disconnect()}}),{threshold:.6}).observe(cir);
 }
 </script>
 </body>
