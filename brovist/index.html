@@ -43,6 +43,11 @@ nav a{color:var(--mute);text-decoration:none}nav a:hover{color:#fff}
 .lead{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;margin:22px 0 32px}
 .lead p{color:var(--mute);max-width:31em}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:500;text-decoration:none;color:#1c0d04;background:linear-gradient(180deg in oklab,#f6c3a0,#d98a5a);transition:box-shadow .5s,transform .5s}
+.ghost{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:500;text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px #e39a6c99;transition:box-shadow .5s}.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--cu),0 0 0 5px #e39a6c26}
+.msg{display:flex;gap:20px}
+.cir .ghost{flex:none;margin-left:12px;background:#08090bcc}
+.alt{text-align:right;margin-top:18px;font-size:15px;color:var(--mute)}.alt a{color:var(--cu);text-underline-offset:4px}
+.act{display:flex;flex-wrap:wrap;gap:12px 14px}
 .btn:hover{transform:translateY(-1px);box-shadow:0 0 0 5px #e39a6c40}
 
 .plate{position:relative;border-radius:18px;padding:clamp(14px,2.2vw,30px)}
@@ -117,11 +122,13 @@ footer{padding-block:22px;font-size:14px;color:#a9afb9}footer .in div{max-width:
 }
 @media(max-width:600px){
  body{font-size:16px}section{--px:132%}
+ .act{flex:1 1 100%}.act a{flex:1 1 100%;justify-content:center;min-height:54px}.alt{text-align:left}
  .stats{grid-template-columns:minmax(0,1fr)}.stats div{display:grid;grid-template-columns:8.4em minmax(0,1fr);align-items:center}.stats b{margin:0;font-size:32px}
  .mon .v{font-size:19px}
  .cir{position:relative;flex-wrap:wrap;margin-right:0}
  .cir .w.s{flex:1 1 0;margin-right:34px}
  .cir .btn{flex:0 0 calc(100% - max(5vw,16px));justify-content:center;margin:26px 0 0 max(5vw,16px);min-height:56px;z-index:1}
+ .cir .ghost{flex:0 0 calc(100% - max(5vw,16px));justify-content:center;margin:12px 0 0 max(5vw,16px);min-height:56px}
  .cir::after{content:"";position:absolute;right:34px;top:29px;width:2px;height:60px;background:#c87442}
  .mon{margin-inline:calc(6px - max(5vw,16px));padding-inline:12px}.mon svg{height:290px}
 }
@@ -132,10 +139,10 @@ footer{padding-block:22px;font-size:14px;color:#a9afb9}footer .in div{max-width:
 <main>
 
 <section class="hero">
-<nav style="padding-inline:0"><b>Эмиль</b><a href="https://t.me/weidust102">Telegram @weidust102</a></nav>
+<nav style="padding-inline:0"><b>Эмиль</b><span class="msg"><a href="https://t.me/weidust102">Telegram</a><a href="https://max.ru/u/f9LHodD0cOIHDdb0_QUYfVAkpW3hiOCcXqRRgFRKp4AyDZXvjro9h30SdJ8">MAX</a></span></nav>
 <div class="in">
 <h1>Как мастер бровей получает записи из&nbsp;чатов своего ЖК без&nbsp;рекламного бюджета</h1>
-<div class="lead"><p>Мастер бровей, Уфа. Я сделал сайт с онлайн-записью и Telegram-бота, который выдаёт мастеру отдельную ссылку для каждого чата. Посты мастер публиковал сам, по моей инструкции. По ссылкам из чатов своего жилого комплекса «Записаться» нажали 51 раз.</p><a class="btn" href="https://t.me/weidust102">Обсудить проект</a></div>
+<div class="lead"><p>Мастер бровей, Уфа. Я сделал сайт с онлайн-записью и Telegram-бота, который выдаёт мастеру отдельную ссылку для каждого чата. Посты мастер публиковал сам, по моей инструкции. По ссылкам из чатов своего жилого комплекса «Записаться» нажали 51 раз.</p><div class="act"><a class="btn" href="https://t.me/weidust102">Обсудить в Telegram</a><a class="ghost" href="https://max.ru/u/f9LHodD0cOIHDdb0_QUYfVAkpW3hiOCcXqRRgFRKp4AyDZXvjro9h30SdJ8">Написать в MAX</a></div></div>
 <div class="plate wires" id="plate">
 <ul><li>Чаты своего ЖК<b class="n">43</b></li><li>Городской чат «Уфа и пригород»<b class="n">9</b></li><li>Барахолка своего ЖК<b class="n">8</b></li><li>Instagram<b class="n">4</b></li><li><span>Без метки<span class="wd">: прямые заходы, Карты, поиск</span></span><b class="n">47</b></li></ul>
 <canvas id="cv" aria-hidden="true"></canvas>
@@ -181,7 +188,7 @@ footer{padding-block:22px;font-size:14px;color:#a9afb9}footer .in div{max-width:
 <div style="align-self:end"><h3>Эмиль</h3><p style="margin-top:10px">6 лет веду digital-проекты от старта до сдачи: сайты, приложения, продвижение. Работаю напрямую с владельцами, без посредников. <a href="../">Услуги и цены</a></p><p>Сайт из кейса: <a href="https://browboss-ufa.ru/">browboss-ufa.ru</a></p></div></div>
 <div class="cir" id="cir"><div class="w"><i></i><i style="top:8px"></i></div>
 <svg viewBox="0 0 84 60" aria-hidden="true"><g fill="none" stroke="#e39a6c" stroke-linecap="round"><path d="M0 30H10M74 30H84" stroke-width="2"/><path class="arm" d="M10 30H74" stroke-width="5"/></g><g fill="#08090b" stroke="#e39a6c" stroke-width="3"><circle cx="10" cy="30" r="6"/><circle cx="74" cy="30" r="6"/></g></svg>
-<div class="w s"><i></i></div><a class="btn" href="https://t.me/weidust102">Обсудить проект</a></div>
+<div class="w s"><i></i></div><a class="btn" href="https://t.me/weidust102">Обсудить в Telegram</a><a class="ghost" href="https://max.ru/u/f9LHodD0cOIHDdb0_QUYfVAkpW3hiOCcXqRRgFRKp4AyDZXvjro9h30SdJ8">Написать в MAX</a></div>
 </div></section>
 <footer><div class="in"><div>Источники: Яндекс Метрика (цель «Запись»), Яндекс Бизнес, Вебмастер, статистика сервиса онлайн-записи.</div></div></footer>
 </main>
